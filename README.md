@@ -21,3 +21,7 @@ Heavy Shield is on by default in a new profile. Its built-in domain list works i
 ## Local data
 
 Settings, history, bookmarks, and the browser profile are stored under %LOCALAPPDATA%\Nightglass. Private tabs are excluded from browsing history and session restore. Downloads can still leave files and entries in the shared download list.
+
+## Access and licensing
+
+For access or licensing requests, email Asterfathom LLC at [transmatfiring2@gmail.com](mailto:transmatfiring2@gmail.com).
