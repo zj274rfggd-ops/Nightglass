@@ -24,4 +24,4 @@ Settings, history, bookmarks, and the browser profile are stored under %LOCALAPP
 
 ## Access and licensing
 
-For access or licensing requests, email Asterfathom LLC at [transmatfiring2@gmail.com](mailto:transmatfiring2@gmail.com).
+For access or licensing requests, email Asterfathom LLC at [asterfathom@outlook.com](mailto:asterfathom@outlook.com).
